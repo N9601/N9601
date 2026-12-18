@@ -48,7 +48,7 @@ type Engineer struct {
 }
 
 var me = Engineer{
-    Name: "Gadusatla Nandakishore Reddy",
+    Name: "G Nandakishore Reddy",
     Role: "Software Engineer, Full-Stack & AI Automation @ Verge Scales",
     Base: "Hyderabad, IN (IST)",
     Education: []string{
