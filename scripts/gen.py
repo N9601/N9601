@@ -187,20 +187,20 @@ card("pyroos", "02", "PyroOS", "SYSTEMS · KERNEL", RED,
      ["x86 OS from the boot sector up: paging, heap,", "a filesystem, preemptive multitasking, ring-3",
       "processes with fork and wait, an ELF loader."],
      ["x86 ASM", "C", "QEMU"], "BOOTING")
-card("algowizard", "03", "AlgoWizard", "FULL-STACK · EDTECH", ORANGE,
-     ["Real-time visualizations of data structures and", "algorithms, with Supabase auth and per-user",
-      "progress. Smooth even at high step counts."],
-     ["Next.js", "TypeScript", "Supabase"], "LIVE")
+card("afterspark", "03", "Afterspark", "DEVOPS · RELIABILITY", ORANGE,
+     ["Finds out if an app can recover by itself.", "Gives a test copy a short fault, removes it,",
+      "and measures whether the app comes back."],
+     ["Go", "Docker", "Kubernetes"], "V0.3.0")
 card("flowcad", "04", "FlowCAD", "GRAPHICS · 3D CAD", BLUE,
      ["Parametric 3D CAD in one browser tab:", "booleans, fillets, FDM print check, blueprint",
       "export. Manifold WASM kernel in a Web Worker."],
      ["TypeScript", "three.js", "WASM"], "SHIPPED")
-card("truthbox", "05", "Truthbox", "HACKATHON · TRUST", RED,
+card("algowizard", "05", "AlgoWizard", "FULL-STACK · EDTECH", ORANGE,
+     ["Real-time visualizations of data structures and", "algorithms, with Supabase auth and per-user",
+      "progress. Smooth even at high step counts."],
+     ["Next.js", "TypeScript", "Supabase"], "SOURCE")
+card("truthbox", "06", "Truthbox", "HACKATHON · TRUST", RED,
      ["AR-verified unboxing with a cryptographic", "chain of custody: per-frame SHA-256 chain,",
       "Merkle root, ECDSA-signed manifests."],
      ["JavaScript", "WebCrypto", "PWA"], "LIVE")
-card("tarang", "06", "Tarang", "SIH 2026 · HYDROLOGY", ORANGE,
-     ["Flash-flood early warning for Himalayan", "catchments. Physical terrain + hydrology",
-      "model forecasts the peak per settlement."],
-     ["Python", "NumPy", "Flask", "React"], "PROTOTYPE")
 print("wrote", sorted(p.name for p in OUT.iterdir()))

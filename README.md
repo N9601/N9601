@@ -3,8 +3,10 @@
 <img src="assets/header.svg" alt="Nandakishore Reddy: full-stack engineer, LSM engines, x86 kernels" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=0066FF&center=true&vCenter=true&width=720&lines=Shipping+production+platforms+at+Verge+Scales;Wrote+an+LSM-tree+database+from+scratch+in+Go;Booting+my+own+x86+kernel+in+QEMU;Wiring+LLMs+into+real+business+workflows" alt="typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=0066FF&center=true&vCenter=true&width=720&lines=Shipping+production+platforms+at+Verge+Scales;Wrote+an+LSM-tree+database+from+scratch+in+Go;Booting+my+own+x86+kernel+in+QEMU;Testing+whether+apps+recover+from+outages;Wiring+LLMs+into+real+business+workflows" alt="typing intro"/>
 </a>
+
+<p>Full-stack and AI automation engineer. I also build systems from scratch: <a href="https://github.com/N9601/SolderDB">a database</a>, <a href="https://github.com/N9601/PyroOS">an operating system</a> and <a href="https://github.com/N9601/afterspark">a tool that tests whether apps recover from outages</a>.<br/>TypeScript, React, Go, PostgreSQL and n8n. CSE at VNR VJIET, class of 2029.</p>
 
 <br/><br/>
 
@@ -34,7 +36,7 @@
 
 ### `$ whoami`
 
-​```go
+```go
 package main
 
 type Engineer struct {
@@ -55,11 +57,11 @@ var me = Engineer{
         "B.Tech CSE @ VNR VJIET (2026 - present)",
         "Diploma CSE @ TRR, CGPA 9.18 / 10, top 1% of cohort",
     },
-    Builds:   []string{"LSM-tree storage engines", "x86 kernels", "LLM pipelines"},
+    Builds:   []string{"LSM-tree storage engines", "x86 kernels", "LLM pipelines", "outage-recovery tests"},
     Ships:    []string{"payroll", "order operations", "marketing intelligence"},
     OffClock: []string{"perf tuning", "custom Android ROMs", "music", "films", "photography"},
 }
-​```
+```
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
@@ -101,16 +103,16 @@ var me = Engineer{
 
 <table>
 <tr>
-<td><a href="https://github.com/N9601/SolderDB"><img src="assets/card-solderdb.svg" width="100%" alt="SolderDB"/></a></td>
-<td><a href="https://github.com/N9601/PyroOS"><img src="assets/card-pyroos.svg" width="100%" alt="PyroOS"/></a></td>
+<td><a href="https://github.com/N9601/SolderDB"><img src="assets/card-solderdb.svg" width="100%" alt="SolderDB: a database built from scratch in Go"/></a></td>
+<td><a href="https://github.com/N9601/PyroOS"><img src="assets/card-pyroos.svg" width="100%" alt="PyroOS: an x86 operating system built from scratch"/></a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/N9601/FlowCAD"><img src="assets/card-flowcad.svg" width="100%" alt="FlowCAD"/></a></td>
-<td><a href="https://github.com/N9601/algowizard"><img src="assets/card-algowizard.svg" width="100%" alt="AlgoWizard"/></a></td>
+<td><a href="https://github.com/N9601/afterspark"><img src="assets/card-afterspark.svg" width="100%" alt="Afterspark: tests whether a running app recovers after a short fault"/></a></td>
+<td><a href="https://github.com/N9601/FlowCAD"><img src="assets/card-flowcad.svg" width="100%" alt="FlowCAD: 3D CAD modeler that runs in the browser"/></a></td>
 </tr>
 <tr>
-<td><a href="https://n9601.github.io/IQOO2k26/"><img src="assets/card-truthbox.svg" width="100%" alt="Truthbox"/></a></td>
-<td><a href="https://github.com/N9601/Tarang"><img src="assets/card-tarang.svg" width="100%" alt="Tarang"/></a></td>
+<td><a href="https://github.com/N9601/algowizard"><img src="assets/card-algowizard.svg" width="100%" alt="AlgoWizard: step-by-step algorithm visualizer"/></a></td>
+<td><a href="https://n9601.github.io/IQOO2k26/"><img src="assets/card-truthbox.svg" width="100%" alt="Truthbox: AR-verified unboxing with signed evidence"/></a></td>
 </tr>
 </table>
 
@@ -119,7 +121,7 @@ var me = Engineer{
 
 <br/>
 
-​```text
+```text
   write ──► WAL (CRC32C, torn-write recovery)
               │
               ▼
@@ -127,11 +129,30 @@ var me = Engineer{
               ▲                    │
               │              bloom filters guard every disk read
   read  ──────┘
-​```
+```
 
 - PocketBase / Supabase-style backend on top: collections with access rules, bcrypt + HMAC-SHA256 auth, blob storage, realtime over SSE, REST API, JS and Go SDKs.
 - Ships as a single Wails desktop executable with a React control center and a live memtable-flush visualizer.
 - Compaction backs off under battery or thermal pressure.
+
+</details>
+
+<details>
+<summary><b>Inside Afterspark</b> &nbsp;<sub>(click to expand)</sub></summary>
+
+<br/>
+
+Some outages keep going after their cause is gone: every client retries, and the retries hold the server down. Afterspark tests for that on a copy of a real app.
+
+```text
+  warm up ──► normal load ──► short fault ──► fault removed ──► did it recover?
+```
+
+- Finds the load at which the app stops recovering by itself.
+- Works on the running app, with no change to its code.
+- Tested on real open-source software as well as the practice apps it comes with.
+- [Sample report](https://n9601.github.io/afterspark/example.html) from a practice app that gets stuck.
+- Try it with Go 1.25 or newer: `go run github.com/N9601/afterspark/cmd/afterspark@latest demo`
 
 </details>
 
@@ -142,6 +163,8 @@ var me = Engineer{
 
 | Repo | What it is | Stack |
 |---|---|---|
+| [**Tarang**](https://github.com/N9601/Tarang) | Flash-flood early warning prototype for Himalayan catchments, SIH 2026: forecasts peak flow and warning time per settlement | Python, NumPy, Flask, React |
+| [**Coefficient**](https://github.com/N9601/coefficient) | Vocabulary app with short daily practice: swipe deck, word puzzle, speed drill and sentence writing | TypeScript, Next.js, React |
 | [**Cinder**](https://github.com/N9601/Cinder) | Chrome extension that turns YouTube videos into Obsidian notes via Gemini, with `[[wikilinks]]` into your existing vault | JavaScript, Gemini, Chrome MV3 |
 | [**Akashavani**](https://github.com/N9601/Skyscanner-Rebuild) &nbsp;<sub>[live](https://akashavani-mauve.vercel.app)</sub> | Travel meta-search rebuild for the RE:BUILD hackathon: flights, stays, cars, price alerts, AI assistant | React, TypeScript, TanStack Query, Zustand |
 | [**Truthbox**](https://github.com/N9601/IQOO2k26) &nbsp;<sub>[live](https://n9601.github.io/IQOO2k26/)</sub> | Source for the card above, iQOO Hackathon 2026 | JavaScript, WebCrypto |
