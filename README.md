@@ -88,10 +88,9 @@ var me = Engineer{
 
 <sub>May - Jun 2026 &nbsp;·&nbsp; TypeScript, React, Supabase, n8n, OpenRouter</sub>
 
-- **Viral-content discovery.** Swipe-to-approve queue refilled by n8n webhooks; rejects are blacklisted forever.
-- **LLM scoring.** Gemini Flash via OpenRouter scores ads and generates keywords that feed every future scan.
-- **Auth and RLS.** Email OTP, Google OAuth, role-based access, Postgres row-level security, expiring team invites.
-- **n8n agents.** Claude-powered research briefs with web search, written to Google Docs atomically.
+- **Content discovery**, with a quick approve or reject queue.
+- **AI scoring** of ads, and AI-written research briefs.
+- **Sign-in and team access**, with roles and invites.
 
 </td>
 </tr>
