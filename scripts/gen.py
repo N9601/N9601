@@ -180,7 +180,7 @@ def divider():
 header()
 divider()
 card("solderdb", "01", "SolderDB", "SYSTEMS · DATABASE", BLUE,
-     ["From-scratch LSM-tree engine in Go: WAL with", "CRC32C recovery, SSTables, leveled compaction,",
+     ["Database with its own engine in Go: WAL with", "CRC32C recovery, SSTables, leveled compaction,",
       "bloom filters. PocketBase-style backend on top."],
      ["Go", "Wails", "React", "SSE"], "SHIPPED")
 card("pyroos", "02", "PyroOS", "SYSTEMS · KERNEL", RED,

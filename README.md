@@ -3,10 +3,10 @@
 <img src="assets/header.svg" alt="Nandakishore Reddy: full-stack engineer, LSM engines, x86 kernels" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=0066FF&center=true&vCenter=true&width=720&lines=Shipping+production+platforms+at+Verge+Scales;Wrote+an+LSM-tree+database+from+scratch+in+Go;Booting+my+own+x86+kernel+in+QEMU;Testing+whether+apps+recover+from+outages;Wiring+LLMs+into+real+business+workflows" alt="typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=0066FF&center=true&vCenter=true&width=720&lines=Shipping+production+platforms+at+Verge+Scales;Building+a+database+in+Go;Booting+my+own+x86+kernel+in+QEMU;Testing+whether+apps+recover+from+outages;Wiring+LLMs+into+real+business+workflows" alt="typing intro"/>
 </a>
 
-<p>Full-stack and AI automation engineer. I also build systems from scratch: <a href="https://github.com/N9601/SolderDB">a database</a>, <a href="https://github.com/N9601/PyroOS">an operating system</a> and <a href="https://github.com/N9601/afterspark">a tool that tests whether apps recover from outages</a>.<br/>TypeScript, React, Go, PostgreSQL and n8n. CSE at VNR VJIET, class of 2029.</p>
+<p>Full-stack and AI automation engineer. Outside work, I like learning how things run underneath, so I made <a href="https://github.com/N9601/SolderDB">a database</a>, <a href="https://github.com/N9601/PyroOS">a small operating system</a> and <a href="https://github.com/N9601/afterspark">a tool that tests whether apps recover from outages</a>.<br/>TypeScript, React, Go, PostgreSQL and n8n. CSE at VNR VJIET, class of 2029.</p>
 
 <br/><br/>
 
@@ -102,8 +102,8 @@ var me = Engineer{
 
 <table>
 <tr>
-<td><a href="https://github.com/N9601/SolderDB"><img src="assets/card-solderdb.svg" width="100%" alt="SolderDB: a database built from scratch in Go"/></a></td>
-<td><a href="https://github.com/N9601/PyroOS"><img src="assets/card-pyroos.svg" width="100%" alt="PyroOS: an x86 operating system built from scratch"/></a></td>
+<td><a href="https://github.com/N9601/SolderDB"><img src="assets/card-solderdb.svg" width="100%" alt="SolderDB: a database written in Go"/></a></td>
+<td><a href="https://github.com/N9601/PyroOS"><img src="assets/card-pyroos.svg" width="100%" alt="PyroOS: a small x86 operating system"/></a></td>
 </tr>
 <tr>
 <td><a href="https://github.com/N9601/afterspark"><img src="assets/card-afterspark.svg" width="100%" alt="Afterspark: tests whether a running app recovers after a short fault"/></a></td>
