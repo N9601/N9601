@@ -77,9 +77,9 @@ var me = Engineer{
 
 <sub>Jun 2026 - present &nbsp;·&nbsp; TypeScript, React, Express, Drizzle, Postgres, Vercel</sub>
 
-- **Payroll module, end to end.** Attendance syncs nightly to RazorpayX in concurrent batches to fit Vercel's 30s limit; variable pay auto-computed from delivery, return and reshipment metrics; PDF payslips.
-- **Reshipments workflow.** Schema, Shopify order creation, webhooks, audit trail and a six-status lifecycle, with fallbacks when Shopify is missing the parent order.
-- **Nightly reconciliation** against Delhivery that detects and repairs stalled shipments across stores.
+- **Payroll**, built end to end.
+- **Reshipments**, from request to delivery.
+- **Nightly checks** that find and fix stalled shipments.
 
 </td>
 <td width="50%" valign="top">
