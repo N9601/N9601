@@ -2,6 +2,7 @@
 
 <img src="assets/header.svg" alt="Nandakishore Reddy: full-stack engineer, LSM engines, x86 kernels" width="100%"/>
 
+
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=0066FF&center=true&vCenter=true&width=720&lines=Shipping+production+platforms+at+Verge+Scales;Building+a+database+in+Go;Booting+my+own+x86+kernel+in+QEMU;Testing+whether+apps+recover+from+outages;Wiring+LLMs+into+real+business+workflows" alt="typing intro"/>
 </a>
